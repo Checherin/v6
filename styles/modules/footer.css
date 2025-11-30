@@ -1,0 +1,8 @@
+/* styles/modules/footer.css - Стили подвала */
+
+footer {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    padding: 15px 20px;
+    text-align: center;
+}

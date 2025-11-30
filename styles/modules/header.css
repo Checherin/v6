@@ -1,0 +1,8 @@
+/* styles/modules/header.css - Стили шапки */
+
+header {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    padding: 15px 20px;
+    text-align: center;
+}

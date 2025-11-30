@@ -1,0 +1,79 @@
+dekko-php/
+│
+├── index.php                               
+├── logout.php                              
+│
+├── application/
+│   ├── connect/
+│   │   └── connect.php                    
+│   │
+│   ├── pages/                             
+│   │   ├── authorization.php             
+│   │   ├── registration.php              
+│   │   ├── index_page.php                
+│   │   ├── about.php                     
+│   │   ├── gallery.php                   
+│   │   ├── services.php                  
+│   │   └── contacts.php                  
+│   │
+│   ├── user/                              
+│   │   ├── user_profile.php              
+│   │   ├── create_request.php            
+│   │   └── my_requests.php               
+│   │
+│   ├── admin/                             
+│   │   ├── admin_panel.php               
+│   │   ├── requests_functions.php        
+│   │   └── requests_table.php            
+│   │
+│   ├── processing_form/                   
+│   │   ├── auth/
+│   │   │   └── process_auth.php
+│   │   ├── reg/
+│   │   │   └── process_reg.php
+│   │   ├── contacts/
+│   │   │   └── process_contact.php
+│   │   └── requests/
+│   │       └── process_create_request.php
+│   │
+│   └── photo/                             
+│       ├── index/
+│       ├── about/
+│       ├── gallery/
+│       ├── services/
+│       ├── contacts/
+│       └── icons/
+│
+├── components/                    
+│   ├── forms/
+│   │   ├── form_authorization.php        
+│   │   ├── form_registration.php         
+│   │   └── form_request.php              
+│   │
+│   ├── navigation/
+│   │   └── navigation.php                
+│   │
+│   ├── header.php                         
+│   └── footer.php                         
+│
+└── styles/
+    ├── styles.css
+    ├── global.css
+    │
+    ├── modules/
+    │   ├── navigation.css
+    │   ├── forms.css
+    │   ├── tables.css
+    │   ├── header.css
+    │   └── footer.css
+    │
+    └── pages/
+        ├── index.css
+        ├── about.css
+        ├── gallery.css
+        ├── services.css
+        ├── contacts.css
+        ├── authorization.css
+        ├── registration.css
+        ├── admin.css
+        └── profile.css
